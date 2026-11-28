@@ -1,0 +1,37 @@
+[gd_scene format=3 uid="uid://b0dp2fx02kppm"]
+
+[ext_resource type="Script" uid="uid://diw7euw4u8j1t" path="res://scripts/world.gd" id="1_nnsk1"]
+
+[node name="World" type="Control" unique_id=1380433644]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_nnsk1")
+metadata/_custom_type_script = "uid://diw7euw4u8j1t"
+
+[node name="VSplitContainer" type="VSplitContainer" parent="." unique_id=1713385129]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+split_offsets = PackedInt32Array(600)
+split_offset = 600
+
+[node name="Output" type="RichTextLabel" parent="VSplitContainer" unique_id=1468892170]
+layout_mode = 2
+text = "~/g0rd0n/real-code/ > hello
+world
+~/g0rd0n/real-code/ > hello
+world
+"
+scroll_following = true
+
+[node name="Input" type="TextEdit" parent="VSplitContainer" unique_id=1730558032]
+layout_mode = 2
+text = "asdfasdfasdfasdf	"
+placeholder_text = "Enter suggestions here..."
